@@ -1,0 +1,7 @@
+Terms of Use & License Notices Recorded: 2026-12-09
+- RDKit: BSD 3-Clause License (https://www.rdkit.org/)
+- scikit-learn: BSD 3-Clause License (https://scikit-learn.org/)
+- PyTorch: BSD-style License (https://pytorch.org/)
+- LightGBM: MIT License (https://github.com/microsoft/LightGBM)
+- ChEMBL / EMBL-EBI: CC BY-SA 3.0 (https://chembl.gitbook.io/chembl-interface-documentation)
+- RCSB PDB: CC0 1.0 / RCSB Policies (https://www.rcsb.org/pages/policies)

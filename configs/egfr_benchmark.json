@@ -1,0 +1,49 @@
+{
+  "seed": 42,
+  "benchmark": {
+    "pdb_id": "1M17",
+    "ligand_resname": "AQ4",
+    "chembl_target_id": "CHEMBL203",
+    "max_compounds": 800,
+    "pocket_radius_angstrom": 6.5,
+    "num_conformers": 3
+  },
+  "split": {
+    "method": "scaffold",
+    "val_fraction": 0.15,
+    "test_fraction": 0.15
+  },
+  "model": {
+    "hidden_dim": 64,
+    "num_egnn_layers": 2,
+    "num_transformer_layers": 2,
+    "num_heads": 4,
+    "num_rbf": 24,
+    "cutoff_angstrom": 5.5,
+    "dropout": 0.1
+  },
+  "training": {
+    "epochs": 35,
+    "batch_size": 48,
+    "lr": 0.002,
+    "weight_decay": 0.0002,
+    "grad_clip": 1.0,
+    "use_amp": false
+  },
+  "diffusion": {
+    "timesteps": 35,
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "epochs": 35,
+    "lr": 0.002,
+    "bond_guidance_weight": 0.45,
+    "clash_guidance_weight": 0.45
+  },
+  "prioritization": {
+    "potency_weight": 0.40,
+    "interaction_weight": 0.25,
+    "mpo_weight": 0.20,
+    "strain_weight": 0.15,
+    "ad_similarity_threshold": 0.30
+  }
+}
